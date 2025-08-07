@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+}
+
+.container {
+  margin-top: 84px;
+}
+
+.composerlogo {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.composerlogo h2 {
+  font-family: Jost;
+  text-align: center;
+  font-size: 48px;
+  background: linear-gradient(to right, #E54130, #753ADF 90%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.composerlogo p {
+  font-family: Avenir;
+  font-weight: 400px;
+  font-size: 24px;
+  text-align: center;
+  color: #B1B7E9;
+  opacity: 50%;
+}
+
+input {
+  color: #B1B7E9;
+  width: 564px;
+  height: 72px;
+  border: 1px solid #B1B7E9;
+  border-radius: 16px;
+  background: black;
+  text-align: center;
+}
+
+input::placeholder {
+  font-family: Avenir;
+  font-weight: 400px;
+  font-size: 18px;
+  width: 132px;
+  height: 28px;
+  color: #B1B7E9;
+  padding-left: 24px;
+}
+
+button {
+  width: 140px;
+  height: 72px;
+  padding: 24px;
+  color: #070918;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.5);
+  font-family: Avenir;
+  font-size: 16px;
+}
+
+.sharp {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.para {
+  width: 438px;
+  height: 25px;
+  font-size: 18px;
+  color: #B1B7E9;
+}
+
+.images {
+  width: 212px;
+  height: 60px;
+  gap: 16px;
+}
+
+.solid {
+  width: 720px;
+  height: 92px;
+  border-radius: 16px;
+  border: 1px;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+  
+}
